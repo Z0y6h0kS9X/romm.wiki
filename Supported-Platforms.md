@@ -127,7 +127,7 @@ GP32 | `gp32` |  | <a href="https://www.mobygames.com/platform/gp32" target="_bl
 GVM | `gvm` |  | <a href="https://www.mobygames.com/platform/gvm" target="_blank" rel="noopener norefer">Mobygames</a>
 Galaksija | `galaksija` |  | <a href="https://www.mobygames.com/platform/galaksija" target="_blank" rel="noopener norefer">Mobygames</a>
 Gamate | `gamate` | <a href="https://www.igdb.com/platforms/gamate" target="_blank" rel="noopener norefer">IGDB</a>|  |
-Game & Watch | `game-and-watch` | <a href="https://www.igdb.com/platforms/game-and-watch" target="_blank" rel="noopener norefer">IGDB</a>|  |
+Game & Watch | `g-and-w` | <a href="https://www.igdb.com/platforms/g-and-w" target="_blank" rel="noopener norefer">IGDB</a>|  |
 Game Boy | `gb` | <a href="https://www.igdb.com/platforms/gb" target="_blank" rel="noopener norefer">IGDB</a>| <a href="https://www.mobygames.com/platform/gameboy" target="_blank" rel="noopener norefer">Mobygames</a>
 Game Boy Advance | `gba` | <a href="https://www.igdb.com/platforms/gba" target="_blank" rel="noopener norefer">IGDB</a>| <a href="https://www.mobygames.com/platform/gameboy-advance" target="_blank" rel="noopener norefer">Mobygames</a>
 Game Boy Color | `gbc` | <a href="https://www.igdb.com/platforms/gbc" target="_blank" rel="noopener norefer">IGDB</a>| <a href="https://www.mobygames.com/platform/gameboy-color" target="_blank" rel="noopener norefer">Mobygames</a>
