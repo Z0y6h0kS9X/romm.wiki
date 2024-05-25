@@ -22,7 +22,7 @@ When scanning the folders mounted in `/library/roms`, the scanner tries to match
 
 The background scan task times out after 4 hours, which can happen if you have a very large library. The easiest work around is to keep running scans every 4 hours, **without** checking the "Complete rescan" option.
 
-## API Requests
+## Authentication
 
 ### Error: `403 Forbidden` 
 
@@ -37,6 +37,13 @@ This error is known to happen on Chrome, but could happen in other browsers; man
 ### Error: `400 Bad Request` on the Websocket endpoint
 
 If you're running RomM behind a reverse-proxy (Caddy, NGINX, etc.), ensure that websockets are supported and enabled. This may vary depending on the reverse proxy solution being used. In the case of Nginx Proxy Manager, enable the "Websockets Support" toggle when editing the proxy host.
+
+### Unable to login: Incorrect username or password
+
+Double-check that you're entering your username and password correctly. If you're signing into the admin account for the first time, use the credentials you set for `ROMM_AUTH_USERNAME` and `ROMM_AUTH_PASSWORD`.
+
+> [!WARNING]  
+> **If you did not set credentials before starting the RomM container, changing these and restarting/removing the container will have no effect.** Either use the default credentials (found in the example docker-compose.yml), or delete your mariadb volume/data and re-up.
 
 ## Miscellaneous
 
