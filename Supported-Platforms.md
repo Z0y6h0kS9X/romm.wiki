@@ -164,6 +164,7 @@ Intellivision | `intellivision` | <a href="https://www.igdb.com/platforms/intell
 Intellivision Amico | `intellivision-amico` | <a href="https://www.igdb.com/platforms/intellivision-amico" target="_blank" rel="noopener norefer">IGDB</a>|  |
 Interact Model One | `interact-model-one` |  | <a href="https://www.mobygames.com/platform/interact-model-one" target="_blank" rel="noopener norefer">Mobygames</a>
 Interton Video 2000 | `interton-video-2000` |  | <a href="https://www.mobygames.com/platform/interton-video-2000" target="_blank" rel="noopener norefer">Mobygames</a>
+Interton VC 4000 | `vc-4000` | <a href="https://www.igdb.com/platforms/vc-4000" target="_blank" rel="noopener norefer">IGDB</a>|  |
 J2ME | `j2me` |  | <a href="https://www.mobygames.com/platform/j2me" target="_blank" rel="noopener norefer">Mobygames</a>
 Jolt | `jolt` |  | <a href="https://www.mobygames.com/platform/jolt" target="_blank" rel="noopener norefer">Mobygames</a>
 Jupiter Ace | `jupiter-ace` |  | <a href="https://www.mobygames.com/platform/jupiter-ace" target="_blank" rel="noopener norefer">Mobygames</a>
@@ -360,7 +361,6 @@ TurboGrafx-16/PC Engine | `turbografx16--1` | <a href="https://www.igdb.com/plat
 Turbografx-16/PC Engine CD | `turbografx-16-slash-pc-engine-cd` | <a href="https://www.igdb.com/platforms/turbografx-16-slash-pc-engine-cd" target="_blank" rel="noopener norefer">IGDB</a>| <a href="https://www.mobygames.com/platform/turbografx-cd" target="_blank" rel="noopener norefer">Mobygames</a>
 V.Flash | `vflash` |  | <a href="https://www.mobygames.com/platform/vflash" target="_blank" rel="noopener norefer">Mobygames</a>
 V.Smile | `vsmile` | <a href="https://www.igdb.com/platforms/vsmile" target="_blank" rel="noopener norefer">IGDB</a>| <a href="https://www.mobygames.com/platform/vsmile" target="_blank" rel="noopener norefer">Mobygames</a>
-VC 4000 | `vc-4000` | <a href="https://www.igdb.com/platforms/vc-4000" target="_blank" rel="noopener norefer">IGDB</a>|  |
 VIS | `vis` |  | <a href="https://www.mobygames.com/platform/vis" target="_blank" rel="noopener norefer">Mobygames</a>
 Vectrex | `vectrex` | <a href="https://www.igdb.com/platforms/vectrex" target="_blank" rel="noopener norefer">IGDB</a>| <a href="https://www.mobygames.com/platform/vectrex" target="_blank" rel="noopener norefer">Mobygames</a>
 Versatile | `versatile` |  | <a href="https://www.mobygames.com/platform/versatile" target="_blank" rel="noopener norefer">Mobygames</a>
